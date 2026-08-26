@@ -1,0 +1,33 @@
+{
+    "name": "iscosta77/gallery",
+    "description": "Gallery — galeria de imagens a partir de uma pasta, sem framework: lista as fotos de um diretorio (com thumbs opcionais), monta a grade responsiva e o slider/lightbox em JS puro. Zero dependencias (so PHP).",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["gallery", "galeria", "slider", "lightbox", "grid", "imagens", "php"],
+    "authors": [
+        {"name": "Hermes Agent (Nous Research)", "role": "creator and maintainer"},
+        {"name": "Ildefonso Costa", "email": "iscosta77@hotmail.com", "role": "publisher"}
+    ],
+    "require": {
+        "php": "^8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Hermes\\Gallery\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Hermes\\Gallery\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit --testdox"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
